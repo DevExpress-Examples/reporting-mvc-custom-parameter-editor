@@ -1,7 +1,7 @@
 ' Note: For instructions on enabling IIS6 or IIS7 classic mode, 
 ' visit http://go.microsoft.com/?LinkId=9394802
 Imports System.Web.Http
-
+Imports Microsoft.Extensions.Logging
 Imports DevExpress.Web.Mvc
 Imports CustomParameterEditorAspNetMvcExample.Services
 
@@ -18,9 +18,9 @@ Public Class MvcApplication
         DevExpress.XtraReports.Web.Extensions.ReportStorageWebExtension.RegisterExtensionGlobal(New CustomReportStorageWebExtension(Server.MapPath("/Reports")))
         System.Net.ServicePointManager.SecurityProtocol = System.Net.ServicePointManager.SecurityProtocol Or System.Net.SecurityProtocolType.Tls12
         MVCxReportDesigner.StaticInitialize()
-        DevExpress.XtraReports.Web.ClientControls.LoggerService.Initialize(Sub(ex, message)
-                                                                               System.Diagnostics.Debug.WriteLine("[{0}]: Exception occurred. Message: '{1}'. Exception Details:\r\n{2}", DateTime.Now, message, ex)
-                                                                           End Sub)
+        DevExpress.XtraReports.Web.ClientControls.LoggerService.SetLoggerFactory(LoggerFactory.Create(Sub(builder)
+                                                                                                          builder.AddDebug()
+                                                                                                      End Sub))
 #Region "RegisterSerializer"
         DevExpress.Utils.DeserializationSettings.RegisterTrustedClass(GetType(CustomParameterType))
         DevExpress.Utils.DeserializationSettings.RegisterTrustedClass(GetType(CustomParameterType()))
