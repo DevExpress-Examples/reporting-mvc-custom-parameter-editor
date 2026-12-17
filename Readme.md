@@ -29,7 +29,7 @@ VB:
 ## Documentation
 
 - [Register Custom Report Parameter Types](https://docs.devexpress.com/XtraReports/400206/web-reporting/asp-net-mvc-reporting/end-user-report-designer-in-asp-net-mvc-applications/customization/register-custom-report-parameter-types)
-- [Provide Custom Editors for Report Parameters](https://docs.devexpress.com/XtraReports/115352/create-end-user-reporting-applications/web-reporting/document-viewer/html5-document-viewer/api-and-customization/provide-custom-editors-for-report-parameters)
+- [Create Editors for Custom Parameter Types in an ASP.NET MVC Application](https://docs.devexpress.com/XtraReports/403216/web-reporting/asp-net-mvc-reporting/report-parameters-in-asp-net-mvc-applications/create-editors-for-custom-parameter-types)
 - [Use Report Parameters](https://docs.devexpress.com/XtraReports/4812/detailed-guide-to-devexpress-reporting/shape-report-data/use-report-parameter)
 - [XML Serialization](https://docs.devexpress.com/XtraReports/10011/detailed-guide-to-devexpress-reporting/store-and-distribute-reports/store-report-layouts-and-documents/xml-serialization)
 - [Reporting — Safe Deserialization](https://docs.devexpress.com/XtraReports/404485/safe-deserialization)
